@@ -67,6 +67,3 @@ log_info "Installing from TOML..."
 uv tool install . -n --reinstall --force >/dev/null 2>&1
 
 ##
-
-
-# 
